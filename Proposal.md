@@ -26,30 +26,30 @@ There are several ways to combat loneliness or facilitating social connection bu
 During the design stage, there are several existed designs that were being compared and inspired our design such as GrandPad and LoveBox. GrandPad is a tablet that was designed for the elderly and it can connect to other smartphones so it helps to build a private family network for the elderly and his/her family. The idea and interface of GrandPad inspired us that the design concept should be easy to be used by elderly, the interface needs to be simple, font/button size needs to be big and avoid using too many colors. Moreover, the LoveBox is a messenger box that can receive and send a message, other users can send the love message to the box and the heart on the front of the box will spin. This lovely design reminds us that the design concept doesn’t need to be complex, a simple message can also mean a lot to the user. After research and discussion, we have designed two concepts and one will be used as the final concept in the future.
 
 ### Concept A - MusicPad
-**Aim: **
+**Aim** <br>
 Share feeling, received message and building community through music.
  
-**User: **
+**User**<br>
 Elderly who is alone, family member, other elderly in the neighborhood
  
-**Form: **
+**Form**<br>
 A tablet-like a device and an app
  
-**Description and Insights: **
+**Description and Insights**<br>
 This concept is a device that has an application that can search, recommend, share music with others. If the user like or interest in the music that was shared by others, they can click the match button and will receive notification in the future if that user shares another music. There will also be a conversation function for the user to contact other users, the conversation method will be simply tapping and hold the button and speak, so all message will be an audio message. There will also be a smartphone app version for this concept which can be used by the elderly’s family. The profile setup will be simplified to just using ID, favorite type of music and contact(optional).
 This concept encourages lonely elderly to share their preference or express their feelings through music to others as a first step of reaching out. The recommendation that will be provided every day will be based on nearby location, popularity, and preference of the users. Compared to GrandPad, MusicPad is not just a device that is designed to build a private network with family but also be able to share the feeling, received the message and building community through music.
 
 ### Concept B - MusicBox
-**Aim: **
+**Aim**<br>
 Getting closer relationship between elderly with their children, grandchildren, or friends by using music to communicate.
  
-**Audience: **
+**Audience**<br>
 Elderly who live alone. They have children, grandchildren, and friends.
  
-**Form: **
+**Form**<br>
 Physical box and mobile application
  
-**Description and Insights: **
+**Description and Insights**<br>
 Since some of the research support that music therapy able to cure depression in old people. Music helps the elderly to express their emotions and reduce their loneliness. And to engage with the idea of increasing the interaction frequency, our group came up with a concept which can combine these two methods. Our concept is to design a box with a screen on the top side. The screen would be able to show the text message and a song name which send from the other people. A speaker will also attach to the box allow to play the songs. The boRegard to the elderly do not use any mobile apps, MusicBox will be good for them just receive a warm message from people who care about them.
  
 There will be an app to support this project as well. The app will have a music library which allows the user to select music to send to the box. It could also send a text message to the box. Consider the security problem, we might generate an ID number or QR code on each MusicBox so the app could be linked to a specific Music Box. Compared to LoveBox, MusicBox will be mainly focused on using music as a medium of sending warm message and love which will be more effective. 
