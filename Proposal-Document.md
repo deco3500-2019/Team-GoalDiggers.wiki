@@ -183,4 +183,6 @@ National Institute on Aging 2019, ‘Social isolation, loneliness in older peopl
 
 Patricia E. Kahlbaugh, Amanda J. Sperandio, Ashley L. Carlson & Jerry Hauselt (2011) Effects of Playing Wii on Well-Being in the Elderly: Physical Activity, Loneliness, and Mood, Activities, Adaptation & Aging, 35:4, 331-344, retrieved from https://www.tandfonline.com/doi/full/10.1080/01924788.2011.625218?scroll=top&needAccess=true
 
+Aged & Community services Australia (2015) 'Social isolation and loneliness among older Australians', retrieved from https://www.acsa.asn.au/getattachment/Publications-Submissions/Social-Isolation-and-Loneliness/1015-Social-Isolation-and-Loneliness-Paper.pdf.aspx?lang=en-AU
 
+Argyris V. Karapetsas, Irin-Rodopi M. Laskaraki (2015)'Coping with Loneliness through music', retrieved from http://www.encephalos.gr/pdf/52-1-03e.pdf
