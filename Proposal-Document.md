@@ -17,6 +17,43 @@ Furthermore, within 16% of the elderly, a quarter of them (25%) lived alone. And
 There’s also research about how playing Wii affects well-being in the elderly. It’s interesting the result of the elderly playing Wii with a partner could improve social connection and enjoyment and increase the positive mood. Refer to this idea, we would like to consider it in our future design. 
 
 However, our project will focus on resolving the loneliness of the elderly who are living alone, and how we could strengthen social connections between the elderly and the world. 
+
+## Design Opportunity/Concept
+Come again, elderly is our target user of the project and the aim of our project is to resolve loneliness and facilitating social connections between the elderly and the world. To achieve the goal of the project, other stakeholders should also be considered as factors that affect the effectiveness of facilitating social connections. The stakeholders will be elderly, their family and elderly who is completely alone. Besides the elderly who is completely alone (no family and friends), there are several reasons that blocking or weaken the connection of the elderly and their family members. At the family members aspect, the reasons can be the distance between the living place of them and the elderly, heavy daily workload, the gap between generations or simply laziness. At the elderly aspect, the reason can be technology difference (not using internet social network), afraid of annoying family members(low self-esteem) or affected by the mental issue(depression). Living alone cause them isolated by society and feel loneliness and depression. Thus, our aims are including to help these elderlies decrease the feeling of loneliness, strengthen the relationship with their children and grandchildren or bond with other elderlies closer by using music as a medium of connection.
+
+There are several ways to combat loneliness or facilitating social connection but music is effective in connecting people and relatively easy to be accepted. Music can be used as therapy for depression. There is evidence prove that music therapy can improve the mental health of people with depression through promoting pleasure and meaningfulness (Maratos, Crawford, Procter 2011). Moreover, another research has also indicated that listening to music can be used as a solution of decreasing elderly depression and it also highlighted that “The effect of this intervention was different among men and women. Their feelings of loneliness showed a significant decline as well.” (Sheibani Tazraji Sheibani Tazraji, Pakdaman, Dadkhah, Hasanzadeh Tavakoli 2011). Furthermore, music is helpful in building a relation to a sense of wellbeing, belonging and participation. Music can help people who have a mental or physical issue or social disadvantage to find “their voice” to be welcome, to be accepted and to be together in different ways through music. Using music as a medium of connection, it protects either message about themselves or their community and most importantly, connecting with other people from a different area (Stige, Pavlicevic & Ansdell, 2016).
+
+During the design stage, there are several existed designs that were being compared and inspired our design such as GrandPad and LoveBox. GrandPad is a tablet that was designed for the elderly and it can connect to other smartphones so it helps to build a private family network for the elderly and his/her family. The idea and interface of GrandPad inspired us that the design concept should be easy to be used by elderly, the interface needs to be simple, font/button size needs to be big and avoid using too many colors. Moreover, the LoveBox is a messenger box that can receive and send a message, other users can send the love message to the box and the heart on the front of the box will spin. This lovely design reminds us that the design concept doesn’t need to be complex, a simple message can also mean a lot to the user. After research and discussion, we have designed two concepts and one will be used as the final concept in the future.
+
+### Concept A - MusicPad
+**Aim: **
+Share feeling, received message and building community through music.
+ 
+**User: **
+Elderly who is alone, family member, other elderly in the neighborhood
+ 
+**Form: **
+A tablet-like a device and an app
+ 
+**Description and Insights: **
+This concept is a device that has an application that can search, recommend, share music with others. If the user like or interest in the music that was shared by others, they can click the match button and will receive notification in the future if that user shares another music. There will also be a conversation function for the user to contact other users, the conversation method will be simply tapping and hold the button and speak, so all message will be an audio message. There will also be a smartphone app version for this concept which can be used by the elderly’s family. The profile setup will be simplified to just using ID, favorite type of music and contact(optional).
+This concept encourages lonely elderly to share their preference or express their feelings through music to others as a first step of reaching out. The recommendation that will be provided every day will be based on nearby location, popularity, and preference of the users. Compared to GrandPad, MusicPad is not just a device that is designed to build a private network with family but also be able to share the feeling, received the message and building community through music.
+
+### Concept B - MusicBox
+**Aim: **
+Getting closer relationship between elderly with their children, grandchildren, or friends by using music to communicate.
+ 
+**Audience: **
+Elderly who live alone. They have children, grandchildren, and friends.
+ 
+**Form: **
+Physical box and mobile application
+ 
+**Description and Insights: **
+Since some of the research support that music therapy able to cure depression in old people. Music helps the elderly to express their emotions and reduce their loneliness. And to engage with the idea of increasing the interaction frequency, our group came up with a concept which can combine these two methods. Our concept is to design a box with a screen on the top side. The screen would be able to show the text message and a song name which send from the other people. A speaker will also attach to the box allow to play the songs. The boRegard to the elderly do not use any mobile apps, MusicBox will be good for them just receive a warm message from people who care about them.
+ 
+There will be an app to support this project as well. The app will have a music library which allows the user to select music to send to the box. It could also send a text message to the box. Consider the security problem, we might generate an ID number or QR code on each MusicBox so the app could be linked to a specific Music Box. Compared to LoveBox, MusicBox will be mainly focused on using music as a medium of sending warm message and love which will be more effective. 
+
 ## Plan of work 
 ### Initial Requirements & Design (Week 8)
 In terms of connecting between the elderly and society or children, a mobile application is a way that our team focusing on. Our team has to consider how the elderly are able to connect to the society or children by using a mobile application, what kind of functionality will include in the mobile application that can connect to each other, why the elderly need to use our design instead of other design, etc.
@@ -30,7 +67,7 @@ With regard to application, it provides a recommendation list for the elderly to
 On the other hand, the application can send message and music to the MusicBox. It will notify both sides of the users to send messages and music if they are not communicating together for a long time. 
 However, the above approaches are ideas. Our team needs to evaluate and get the result to confirm those approaches are reasonable.
 ### Why the elderly need to use our design?
-The connection between the elderly and society or children is the aim of the product. To achieve this aim, behavioural and ease of use are major concerns in this product. 
+The connection between the elderly and society or children is the aim of the product. To achieve this aim, behavioral and ease of use are major concerns in this product. 
 In Concept A, our team concerns that the elderly may become lonely due to not familiar with social activity or introvert with others. This application helps them to match with common interests music of others. 
 In Concept B, the elderly hope can get a response from their children. The MusicBox is a simple product to help them clicking a button and send care to their children. It is an ease of use product lead to their behavioural which may use this product frequently. The application is also effective and simple for children to receive care from the elderly.
 
@@ -90,6 +127,12 @@ Our team has four members working together on this project.
 * Strengths: Front-end design, UX design, prototype development, user testing, and analyze data.
 * Weakness: Back-end programming.
 * Aspiration & Goals: I’m looking forward to gaining more knowledge about social and mobile computing and develop a professional prototype. Learn how we actually can help to engage social and technology. Able to find out the major aim before designing a product. Moreover, I hope I can learn different skills which I do not have from other members. And most importantly, learn how to engage in a team and contribute as much as I can.
+
+### Wilson 
+* Strengths: Front-end design, UX design, programming, communication, creative
+* Weakness: Zero motivation when the deadline is not close, bad time management, deadline fighter, the active time is mainly after 8 pm, not familiar with programming that is related to hardware
+* Aspiration & Goals: I’m looking forward to designing and develop the prototype of the domain. I’m excited to learn different skills that are required to develop the prototype such as some programming language for hardware. Furthermore, I hope I can learn more about back-end programming and more about “how to design”.
+
 
 
 
@@ -183,6 +226,12 @@ Harrington, M. 2017, ‘The Effects of Loneliness and Isolation on the Elderly�
 https://mylumin.org/the-effects-of-loneliness-and-isolation-to-the-elderly/
 https://www.aihw.gov.au/reports/older-people/older-australia-at-a-glance/contents/demographics-of-older-australians/australia-s-changing-age-and-gender-profile
 
+Maratos, A., Crawford, M., & Procter, S. (2011). Music therapy for depression: It seems to work, but how? British Journal of Psychiatry, 199(2), 92-93. doi:10.1192/bjp.bp.110.087494
+
 National Institute on Aging 2019, ‘Social isolation, loneliness in older people pose health risks’,  Social isolation, loneliness in older people pose health risks, retrieved from https://www.nia.nih.gov/news/social-isolation-loneliness-older-people-pose-health-risks
 
 Patricia E. Kahlbaugh, Amanda J. Sperandio, Ashley L. Carlson & Jerry Hauselt (2011) Effects of Playing Wii on Well-Being in the Elderly: Physical Activity, Loneliness, and Mood, Activities, Adaptation & Aging, 35:4, 331-344, retrieved from https://www.tandfonline.com/doi/full/10.1080/01924788.2011.625218?scroll=top&needAccess=true
+
+Sheibani Tazraji F, Pakdaman S, Dadkhah A, Hasanzadeh Tavakoli M R. The Effect of Music Therapy on Depression and Loneliness in Old People. Salmand: Iranian Journal of Ageing. 2010; 5 (2) Retrieved from: http://salmandj.uswr.ac.ir/article-1-288-en.html
+ 
+Stige, B., Pavlicevic, M., & Ansdell, G. M. (2016). Where music helps : Community music therapy in action and reflection. Retrieved from https://ebookcentral-proquest-com.ezproxy.library.uq.edu.au
