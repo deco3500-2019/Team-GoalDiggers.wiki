@@ -21,7 +21,7 @@
 ### Sprint 1
 * [Project Proposal](Proposal)  
 * [Evaluation Plan](Evaluation) 
-* [Preparation Documents](Preparation Documents)
+* [Preparation Documents](Preparation-Documents)
 
 ***
 
@@ -40,4 +40,4 @@
 ***
 
 ### Other Resources
-* [Raw Data](Raw Data)
+* [Raw Data](Raw-Data)
