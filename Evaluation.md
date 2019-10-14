@@ -1,4 +1,4 @@
-# Evaluation
+# Evaluation Plan
 
 To guarantee the application and music box is achieving to the goals, several evaluations will be conducted. To clarify the goals, our team focus on resolving the loneliness of the elderly and using physical technology helps the elderly increase the interconnection to their children. At this stage, our primary target users are the elderly as they need appropriate support connecting with their children. Second target users are the elderly’s children who need to be considered how to increase the consciousness of attention to the elderly. Testing protocols and informed consent will be prepared and declared to participants prior to the test and interview. Participants have their decision to clarify the questions, abort the test and interview or contact our course staff if they have any concerns in this testing.
 
