@@ -5,9 +5,9 @@
 ***
 
 ### [Design Prototype](Design-Prototype)  
-* [Low-Fideliy Prototype]()
-* [Medium-Fidelity Prototype]()
-* [High-Fidelity Prototype]()  
+* [Low-Fideliy Prototype](Low)
+* [Medium-Fidelity Prototype](Medium-Fidelity-Prototype)
+* [High-Fidelity Prototype](High-Fidelity-Prototype)  
 
 ***
 
