@@ -1,5 +1,5 @@
 ### [Home](home)  
-### [Our Team](Team)  
+### [Our Team](Our-Team)  
 ### [Project Proposal](Proposal)  
 ### [Conference Poster](Poster)
 
