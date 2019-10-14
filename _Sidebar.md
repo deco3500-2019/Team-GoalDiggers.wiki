@@ -1,6 +1,5 @@
 ### [Home](home)  
 ### [Our Team](Our-Team)  
-### [Project Proposal](Proposal)  
 ### [Conference Poster](Poster)
 
 ***
@@ -15,14 +14,30 @@
 ### [Design Process](Design-Process)
 * [Function & Non-Funcitonal Requirement]()
 * []()
+* []()
 
 ***
 
-### [Evaluation](Evaluation)  
+### Sprint 1
+* [Project Proposal](Proposal)  
+* [Evaluation Plan](Evaluation) 
+* [Preparation Documents](Preparation Documents)
 
 ***
 
-### [User Testing](User-Testing)
-
+### Sprint 2
+* [1st User Testing](User-Testing_1)
+* [1st Evaluation](User-Testing_1)
+* [Result](Result_1)
 
 ***
+
+### Sprint 3
+* [2st User Testing](User-Testing_2)
+* [2st Evaluation](User-Testing_2)
+* [Result](Result_2)
+
+***
+
+### Other Resources
+* [Raw Data](Raw Data)
