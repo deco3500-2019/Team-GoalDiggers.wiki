@@ -12,7 +12,7 @@
 ***
 
 ### [Design Process](Design-Process)
-* [Function & Non-Funcitonal Requirement]()
+* [Function & Non-Funcitonal Requirement](Functional&NonFunctional)
 * []()
 * []()
 
