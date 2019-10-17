@@ -1,6 +1,6 @@
 # Process Description
 <img src="https://i.imgur.com/g3qYvx9.png"  width="576" height="448"></img>  
-Figure: Interaction Design Lifecycle
+Figure 1: Interaction Design Lifecycle
   
 The process of the development is based on the interaction design lifecycle which shown below the figure. Four primary phases are implemented: Analysis, Design, Prototype and Evaluation. This process iteration occurs until the prototype satisfies the user demands.
 
@@ -15,6 +15,7 @@ In the last stage, the evaluation will be done by user testing. The prototype wi
 # Conceptual Model Overview
 Based on our design proposal, a conceptual model was generated.  
   
-<img src="https://imgur.com/nlJ15l3.jpg" width="480" height="620"></img>  
+<img src="https://imgur.com/nlJ15l3.jpg" width="480" height="620"></img> 
+Figure 2: Conceptual Model 
 
 The one-sentence problem statement covers two of our main goals design: Sending messages and sending music. 
