@@ -8,7 +8,9 @@ The first phase contains the determination of process for the system. It is the 
 
 The design phase contains planning and designing of the design concepts of the system involves features, operation in terms of the hardware or software, based on the user demands. Further analysis required to discover since there are some issues may find during the iteration. Also, the interaction paradigm is selected.
 
-The prototype phase contains
+The prototype phase contains creating a prototype for the user interface. It also involves the implementation of the system that constructs all the features in a physical manner, how the user interacts with the features, what can the features help the user. This phase may occur in the iteration.
+
+In the last stage, the evaluation will be done by user testing. The prototype will be tested by the users. Based on the responses, all the information collected will be evaluated and prepared for the next iteration. The evaluation plan was created in sprint 1. Our team used formative evaluations which combined heuristic evaluation, cognitive walkthrough and system usability scale.
 
 # Conceptual Model Overview
 Based on our design proposal, a conceptual model was generated.  
