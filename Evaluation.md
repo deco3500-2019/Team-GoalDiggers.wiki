@@ -58,8 +58,3 @@ On the other hand, the summative evaluation conjuncted all the extents of the co
   
 ## Following Stage (Sprint 4 or later)
 For the following stage, the user interface and achievement of user requirements are evaluated through user responses and reactions to the our prototype. Based on the responses and reactions, iteration over all phases may occur to resolve functionality issues and add new features. 
-
-<img src="https://i.imgur.com/g3qYvx9.png"  width="576" height="448"></img>  
-Figure: Interaction Design Lifecycle
-  
-The process of the development is based on the interaction design lifecycle which shown below the figure. Four primary phases are implemented: Analysis, Design, Prototype and Evaluation. This process iteration occurs until the prototype satisfies the user demands.
