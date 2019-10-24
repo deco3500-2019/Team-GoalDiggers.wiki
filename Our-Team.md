@@ -3,8 +3,8 @@
 ## Team Members
 * Wai To Wong (Wilson) 
 * Wu Lai Yin (Peter) (44115001)
-* Nguyen Duc Hung (Kelvin) (44087948)
-* Pei-Shih Chu (Mimi)
+* Nguyen Duc Hung (Kelvin) 
+* Pei-Shih Chu (Mimi) (44087948)
 
 ## Team Contrition
 ### Wai To Wong (Wilson)
