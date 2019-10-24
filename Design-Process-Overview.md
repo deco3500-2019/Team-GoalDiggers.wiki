@@ -23,6 +23,7 @@ Through analyzation, some features would be needed to implement in our next prot
 ## 4. Prototyping (Marvel)
 <img width="690" alt="Screen Shot 2019-10-24 at 9 33 21 PM" src="https://user-images.githubusercontent.com/41930494/67484240-fcf07100-f6aa-11e9-8ec7-c7a5c8baae9c.png">
 <img width="517" alt="Screen Shot 2019-10-24 at 9 34 10 PM" src="https://user-images.githubusercontent.com/41930494/67484243-feba3480-f6aa-11e9-8965-fd90b7b02892.png">
+
 After analyzation, we developed medium fidelity prototype by using Marvel. Besides adding functions that mentioned above, we also created a profile page that users able to manage their profile and know which music box they had connected to.
 
 In this prototype we mocked music list in the form like music library. Assume there are already some songs in the system, and users could add songs into the library. 
