@@ -36,3 +36,6 @@ While developing the third prototype, we decided to forgive Spotify API because 
 
 ## 6. Future improvement
 We received some feedback during the showcase which would be useful for future development. It was suggested allowing users to drop music file in the music library and construct the music library together. Another suggestion was having clearer identifiers, so the receiver could understand when and what song had been sent from the other side easier. And maybe able for user to check unseen message so they won’t missed out text messages or songs.
+
+Below provides the workflow that we expected in the final product:
+![workflow](https://user-images.githubusercontent.com/41930494/67494425-83fa1500-f6bc-11e9-811b-ca7f8ca4ab35.png)
