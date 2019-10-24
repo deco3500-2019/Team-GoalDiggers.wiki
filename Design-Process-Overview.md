@@ -12,11 +12,16 @@ From the user research and interviews, we decided to create an app and an electr
 ![IMG_2350](https://user-images.githubusercontent.com/41930494/67474456-d70da100-f697-11e9-81cf-01ec3af189d7.jpg)
 Our concept was to build an app and an electronic box for Music Box. The app allows users to send music or text message and have a music list that user able to choose what music to send. The audience of the app would be elderly’s family member who are familiar with using smartphones. 
 
-On the other side, for some elderly who don’t use smartphones a lot, we wanted to build a box with a screen on it which elderly could just check the messages by looking up the box. The box can receive message and play the song which send by the app. 
+On the other side, for some elderly who don’t use smartphones a lot, we wanted to build a box with a screen on it which elderly could just check the messages by looking up the box. The box can receive message and play the song which send by the app. In addition, every box will have a unique ID so that app user would be able to recognize which box they want to send to.
 
-## 3. Prototyping (marvel)
+## 3. Test, evaluate, iterate
+We did our first user testing of the initial prototype. At this stage of testing, we wanted to find out what other features could be added in our app and whether our concept could solve our domain problem. We interviewed some elderly and young adults which rarely contact their grandparents. Most of the interviewees thought the idea of sharing music might help increase the frequency of interaction.
 
-## 4. Test, evaluate, iterate
+Our prior issue in this testing is how are we going to create the music library. Some testers suggested if we could connect to Spotify and choose song from there. Also, some suggested to create a local music library and allow them to add songs from their device. However, we wanted to try using Spotify API to connect with them.
+
+Through analyzation, some features would be needed to implement in our next prototype. Including login system and the interaction between the box and app. Testers hoped that not only the app can send message to the box, but also the box can reply the message as well.
+
+## 4. Prototyping (marvel)
 
 ## 5. Prototyping (showcase)
 
