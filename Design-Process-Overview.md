@@ -20,7 +20,7 @@ Our prior issue in this testing is how are we going to create the music library.
 
 Through analyzation, some features would be needed to implement in our next prototype. Including login system and the interaction between the box and app. Testers hoped that not only the app can send message to the box, but also the box can reply the message as well. Also, we decided both elderly and their children or friends can own the box.
 
-## 4. Prototyping (Marvel)
+## 4. Second Prototype (Marvel)
 <img width="690" alt="Screen Shot 2019-10-24 at 9 33 21 PM" src="https://user-images.githubusercontent.com/41930494/67484240-fcf07100-f6aa-11e9-8ec7-c7a5c8baae9c.png">
 <img width="517" alt="Screen Shot 2019-10-24 at 9 34 10 PM" src="https://user-images.githubusercontent.com/41930494/67484243-feba3480-f6aa-11e9-8965-fd90b7b02892.png">
 
@@ -29,6 +29,10 @@ After analyzation, we developed medium fidelity prototype by using Marvel. Besid
 In this prototype we mocked music list in the form like music library. Assume there are already some songs in the system, and users could add songs into the library. 
 
 
-## 5. Prototyping (showcase)
+## 5. Third Prototype (Showcase)
+We had coded our functional prototype for the showcase. In this prototype, we only performed login system, send text messages, send songs by type in the name of the song, and receive text messages and songs. 
+
+While developing the third prototype, we decided to forgive Spotify API because we found out it was quite complicated to implement it. And there’s limitation for playing the songs (could only play 15 seconds). At the end, we added two songs into the system to allow demonstration.
 
 ## 6. Future improvement
+We received some feedback during the showcase which would be useful for future development. It was suggested allowing users to drop music file in the music library and construct the music library together. Another suggestion was having clearer identifiers, so the receiver could understand when and what song had been sent from the other side easier. And maybe able for user to check unseen message so they won’t missed out text messages or songs.
