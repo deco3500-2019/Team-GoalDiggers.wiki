@@ -14,7 +14,7 @@
 ### [Design Process](Design-Process)
 * [Design Process Overview](Design-Process-Overview)
 * [Function & Non-Funcitonal Requirement](Functional-&-Non-Functional-Requirement)
-* []()
+* [Future Work](Future-Work)
 
 ***
 
@@ -37,6 +37,12 @@
 * [2st User Testing](User-Testing_2)
 * [2st Evaluation](User-Testing_2)
 * [Result](Result_2)
+
+***
+
+### Showcase
+* [Preparation](Preparation)
+* [Actual Prototype](Actual-Prototype)
 
 ***
 
