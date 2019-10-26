@@ -10,7 +10,7 @@ A paper prototype is the first roughed prototype we created in the first sprint.
 
 # Scenario
 ## Scenario 1
-
+Alex is the father of Harry. Harry is working on an IT company and only come back home once a year. He was really like his father when he was young. Sometimes Harry missed his father so much when he was stressful. Harry decided to use the MusicBox application and send a message with music to his father. He typed some messages and chose one traditional music song after he logged in the application. Due to the application has the MusicBox ID number, Harry can base on the MusicBox ID and find his father's MusicBox ID and send the message. After Harry sends a message to his father, his father Alex has received a message with a song. The MusicBox automatically plays the song that Harry's has sent. Alex is felt surprising and graceful that what Harry sent the message with a song. He has decided to send back a lovely message with a classical song to his son
 
 ## Scenario 2
 
