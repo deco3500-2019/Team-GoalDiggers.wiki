@@ -33,8 +33,8 @@
 ***
 
 ### Sprint 3
-* [2st User Testing](User-Testing_2)
-* [2st Evaluation](User-Testing_2)
+* [2nd User Testing](2nd_User_Testing)
+* [2nd Evaluation](2nd_Evaluation)
 * [Result](Result_2)
 
 ***
