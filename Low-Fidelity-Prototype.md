@@ -12,10 +12,16 @@ Kelvin is an elder. He has two children and they are working in other countries.
 Emma is a friend of Sam. They are always sick together when they are young. Now they are being old and have difficulty to walk. Sometimes they are willing to meet together and have a chat about their lifestyle. They are not using a mobile phone frequently, but 
 Emma used to send a message to their friends. In contrast, Sam is a traditional person who doesn't really use technology. Emma decided to give him a MusicBox which is fancy and nice looking. Emma connects the MusicBox's ID to her MusicBox application, so she can send a message to Sam.
 
-Sam loves music a lot. Emma decides to login to the application and sends him a message with some music that he likes. Emma usually send music in a specific time, so Sam will sit down and wait the MusicBox receives Emma song. Once the MusicBox receives the message, it automatically plays the music. Sam always enjoys the music that Emma sends to him.
+Sam loves music a lot. Emma decides to login to the application and sends him a message with some music that he likes. Emma usually sends music in a specific time, so Sam will sit down and wait the MusicBox receives Emma song. Once the MusicBox receives the message, it automatically plays the music. Sam always enjoys the music that Emma sends to him.
   
 # Paper Prototype
+After conducting the first research and interview, we decided to develop a web application. Based on the research, we iterated several times to design the best paper prototype that suits the user's demand. The first research and interview can be found under the sprint 2. The research was targeted to the elderly. According to the research, we found that the elderly like listening to music and chat with their friends during free time. Also, they did not frequently saw their children every day due to the distance of work or school. Basically, they had some difficulty to connect with their children. As a result, we started drawing a prototype of connection tool web application included a friend list, send messages with music tools, music playlist and MusicBox connection tool. The following pictures illustrated all the screenshot of each page by using the drawing method. A reminder or notification also included sending to the elderly.
+  
 <img src="https://imgur.com/nTbnrat.jpg"  width="1080" height="450"></img>
+Figure 1: Login & Settings Page
 <img src="https://imgur.com/UQyKwYa.jpg"  width="670" height="500"></img>
+Figure 2: Music Playlist & Send message tool Page
 <img src="https://imgur.com/Ks0XYdE.jpg"  width="670" height="500"></img>
+Figure 3: Friend List with message screen
 <img src="https://imgur.com/QNKZure.jpg"  width="670" height="500"></img>
+Figure 4: MusicBox Connection Page
