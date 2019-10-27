@@ -27,7 +27,7 @@
 ### Sprint 2
 * [1st User Testing](1st-User-Testing)
 * [1st Evaluation](1st-Evaluation)
-* [Result](Result_1)
+* [Result](1st-Result)
 * [Concent Form](https://drive.google.com/drive/folders/1AgXreErvjaFubcZRI9pzmdpr-UTE3HZJ?usp=sharing) 
 
 ***
