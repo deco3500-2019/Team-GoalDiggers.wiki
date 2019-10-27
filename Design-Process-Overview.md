@@ -33,6 +33,7 @@ While developing the third prototype, we decided to forgive Spotify API because 
 
 ## 6. User testing and evaluate
 [Link to information of second testing](https://github.com/deco3500-2019/Team-GoalDiggers/wiki/2nd-User-Testing)
+
 We did another user testing of the latest prototype to discover what should be improved in the future development. 
 
 ## 7. Future improvement
