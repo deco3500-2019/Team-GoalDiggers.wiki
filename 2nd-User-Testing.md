@@ -2,10 +2,10 @@
 Our goal of the second testing is to figure out whether functions are necessary to the app and whether our app solves the problem of elder loneliness. Since our prototype is solving the problem by strengthening the relationship between elderly and their younger family member, we will test two groups of people.
 
 ## Preparation
-Form: interviews and questionnaires (for young adults only).
-Participants: 3 young adults and 3 elderly.
-Materials: phone, pen, and paper to record, questionnaire, laptop, music box.
-Location: UQ campus
+* Form: interviews and questionnaires (for young adults only).
+* Participants: 3 young adults and 3 elderly.
+* Materials: phone, pen, and paper to record, questionnaire, laptop, music box.
+* Location: UQ campus
 
 ## How?
 The team briefly describes what is the purpose of the app, its function, and its audience. The team gives young participants 4 tasks and asked to follow them. For the elderly, we would like to just ask them to wait and receive the new messages. 
