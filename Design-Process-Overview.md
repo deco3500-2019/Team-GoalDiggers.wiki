@@ -1,5 +1,3 @@
-Mimi
-
 ## 1. Initial Research
 After defined what our domain problem is, the design process started with the research that what is the causes behind the problem and how could we improve elderly’s social connection, especially the relationship between them and their family or friends. We decided to have interviews with our target audience to find out our problems and whether they are familiar with using smartphones or other electronic devices. 
 
