@@ -26,13 +26,16 @@ After analyzation, we developed medium fidelity prototype by using Marvel. Besid
 
 In this prototype we mocked music list in the form like music library. Assume there are already some songs in the system, and users could add songs into the library. 
 
-
 ## 5. Third Prototype (Showcase)
 We had coded our functional prototype for the showcase. In this prototype, we only performed login system, send text messages, send songs by type in the name of the song, and receive text messages and songs. 
 
 While developing the third prototype, we decided to forgive Spotify API because we found out it was quite complicated to implement it. And there’s limitation for playing the songs (could only play 15 seconds). At the end, we added two songs into the system to allow demonstration.
 
-## 6. Future improvement
+## 6. User testing and evaluate
+[Link to information of second testing](https://github.com/deco3500-2019/Team-GoalDiggers/wiki/2nd-User-Testing)
+We did another user testing of the latest prototype to discover what should be improved in the future development. 
+
+## 7. Future improvement
 We received some feedback during the showcase which would be useful for future development. It was suggested allowing users to drop music file in the music library and construct the music library together. Another suggestion was having clearer identifiers, so the receiver could understand when and what song had been sent from the other side easier. And maybe able for user to check unseen message so they won’t missed out text messages or songs.
 
 Below provides the workflow that we expected in the final product:
