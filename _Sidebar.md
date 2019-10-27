@@ -10,8 +10,9 @@
 
 ***
 
-### [Design Process](Design-Process)
-* [Design Process Overview](Design-Process-Overview)
+### Design-Process
+* [General Design Process](Design-Process)
+* [Team Design Process Overview](Design-Process-Overview)
 * [Function & Non-Funcitonal Requirement](Functional-&-Non-Functional-Requirement)
 * [Future Work](Future-Work)
 
