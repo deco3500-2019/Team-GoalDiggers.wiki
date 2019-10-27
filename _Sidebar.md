@@ -35,7 +35,7 @@
 
 ### Sprint 3
 * [2nd User Testing](2nd-User-Testing)
-* [2nd Result and Evaluation](2nd-Result and Evaluation)
+* [2nd Result and Evaluation](2nd-Result-and-Evaluation)
 
 ***
 
