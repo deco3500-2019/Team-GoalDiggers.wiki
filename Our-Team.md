@@ -10,7 +10,9 @@ We are Team Goal Diggers. A design team to create the connection between the eld
 ## Team Contrition
 ### Wai To Wong (Wilson)
 ### Wu Lai Yin (Peter)
+As a developer, my contribution would be programming and researching about the understanding of problem space. I have read research papers, conducted data analysis and did the user testing. Due to the knowledge of Human-Computer Interaction that I learned last year, I can apply some of the concepts, such as the heuristic evaluation, cognitive walkthrough and system usability scale. By using those concepts, our team can easier to focus on achieving some goals.  Furthermore, I contributed some of the codings in the product by using React.js to develop our product. But the documentation of this project is still my main job.
   
+For this project, I mainly focus on the documentation of the project, understanding most of the elderly, their children and friends why they need to use our product, what advantages and disadvantages if they use our product, how it can achieve the final goal.  
 ### Nguyen Duc Hung (Kelvin) 
 As a programmer, it was my job to use React, Node.js, and Socket.io to build up the functionalities of the application such as real-time communication between multiples devices, send music by typing the song name, build the user interface based on the design from the designers in my team. Moreover, deployment was also my job, it allows multiples users to access and try the application and it is not limited to my localhost anymore. Especially, by its responsibility, the application is not only desk-top support but also working on mobile devices. I also help the team to conduct user testing to gain useful insights for the prototype to conduct further development in the future.  
    
