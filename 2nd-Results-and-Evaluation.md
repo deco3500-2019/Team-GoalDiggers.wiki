@@ -12,10 +12,10 @@
 
 ## Interview 1 (Young adult)
 Q1: 
-No, but just that I don’t think I need to type in my username again when I type in Music Box’s ID. Cuz since I’ve already logged in, I think that step could be ignore.
+No, but just that I don’t think I need to type in my username again when I type in Music Box’s ID. Cuz since I’ve already logged in, I think that step could be ignored.
 
 Q2: 
-it’s really cool that you can just send your friend a music by just type in the name of the song.
+it’s really cool that you can just send your friend a song by just type in the name of the song.
 
 Q3: 
 I don’t think so.
@@ -23,7 +23,7 @@ I don’t think so.
 Q4: 
 Maybe a friend list so that I can check what box I had added before.
 
-Q5: Yea, I think it really is a good idea. Both me and my grandparents love to listen to music, but we don’t really share each other what songs we are listening. By this app and box, I can easily send music to my grandparents, and my grandparents don’t need to go grab their phone or what. Good idea!
+Q5: Yea, I think it really is a good idea. Both I and my grandparents love to listen to music, but we don’t really share each other what songs we are listening. By this app and box, I can easily send music to my grandparents, and my grandparents don’t need to go grab their phone or what. Good idea!
 Q6: I do think so. Cuz I only listen to music when I’m alone and it comforts me.
 
 ## Interview 2 (Young adult)
@@ -37,13 +37,13 @@ Q3:
 No. It’s good to keep it simple.
 
 Q4: 
-Probably connect to spotify or apple music so we can choose songs to send from there.
+Probably connect to Spotify or apple music so we can choose songs to send from there.
 
 Q5: 
 I’m not sure but it will for me. Because my grandparents don’t really use smartphones a lot, Music Box is easier for them to check messages.
 
 Q6: 
-Yes, I believe. Sometimes a song could remind you some of the good memories.
+Yes, I believe. Sometimes a song could remind you of some of the good memories.
 
 ## Interview 3 (Young adult)
 Q1:
@@ -59,7 +59,7 @@ Q4:
 Like what I just said.
 
 Q5:
-Maybe. In this way I’m able to share what music I’m listening to my grandparents. It’s a good topic to start a conversation with them. And it’s easy to use so I would probably use it a lot.
+Maybe. In this way, I’m able to share what music I’m listening to my grandparents. It’s a good topic to start a conversation with them. And it’s easy to use so I would probably use it a lot.
 
 Q6:
 Yes. Cuz you need to get into one song only when you are alone!
@@ -75,10 +75,10 @@ Q3:
 No, it’s fine to keep it this way. Simple is good.
 
 Q4:
-Yes, definitely. Because I listen to music a lot and would want to share with someone. And by this system, I’m able to share it now and enjoy together.
+Yes, definitely. Because I listen to music a lot and would want to share it with someone. And by this system, I’m able to share it now and enjoy it together.
 
 Q5:
-Yes. Music makes me relief my stress and comfort me.
+Yes. Music makes me relieve my stress and comforts me.
 
 ## Interview 5 (Elderly)
 Q1:
@@ -91,7 +91,7 @@ Q3:
 Maybe clearer signifier that which chat bobbles is music song. Because it was sent as a text message, but if I want to check message history, I might forget which one is the song name.
 
 Q4:
-Yes. Because I usually listen to the music alone, and sometimes I wanted to let my friends listen to it as well. Also let my grandchildren know what I was listening when I was young.
+Yes. Because I usually listen to music alone, and sometimes I wanted to let my friends listen to it as well. Also, let my grandchildren know what I was listening to when I was young.
 
 Q5:
 Yes. I love music. That’s what I do when I’m alone and I don’t feel lonely.
@@ -107,17 +107,17 @@ Q3:
 If I can reply audio message of my voice!
 
 Q4:
-Yes. Because don’t use smartphones a lot, even I use, I use it to call someone only. The box is easy to use, and I can reply the message easily. Able to receive music is even better.
+Yes. Because don’t use smartphones a lot, even I use it, I use it to call someone only. The box is easy to use, and I can reply to the message easily. Able to receive music is even better.
 
 Q5:
 Absolutely. Music makes me happy.
 
 ## Analyzation
 ### Functional
-Most people found out it was quite easy to use and there was not too much confusions. Some additional functions were suggested by the participations and we would like to take these suggestions into our final product.
-By choosing music in the app, a tester mentioned he wanted to connect with Spotify and choose music from there. This has always be our main concern just that we are not able to implement at this moment, so the team hope Spotify can be completely implement to our system. For choosing the music, team also thought if users can drop music file into app's local library and construct the music together, it might be easy to use as well and good for some people don't use Spotify. Also, adding a friend list into the app so users can shoot to another chatroom and they do not to have to type in Box's ID number over and over again. Lastly, we concerned to add a profile manage page letting users to manage their profile, such as change their username and check which Music Boxes they had added.
+Most people found out it was quite easy to use and there were not too many confusions. Some additional functions were suggested by the participation and we would like to take these suggestions into our final product.
+By choosing music in the app, a tester mentioned he wanted to connect with Spotify and choose music from there. This has always been our main concern just that we are not able to implement at this moment, so the team hopes Spotify can be completely implemented to our system. For choosing the music, the team also thought if users can drop music file into app's local library and construct the music together, it might be easy to use as well and good for some people don't use Spotify. Also, adding a friend list into the app so users can shoot to another chatroom and them do not to have to type in Box's ID number over and over again. Lastly, we concerned to add a profile manage page letting users manage their profile, such as change their username and check which Music Boxes they had added.
 
-Most of the suggestions of the functions were received from the app users, let us understand that there are still a lot of aspects that we need to concern. And all of the box's users thought it was easy to use which was good enough for elderly. However, A box's tester suggested to make a clearer identifiers to mark which text bobbles is the name of the song since we send the music by type in the text. Maybe we could filter that this text message is the name of the song, and the change the text color to red when send it, so then people will know this is a song's name not a regular text message. We also wanted to allow the song to be played again by user by clicking the text bobble, because users might missed messages.
+Most of the suggestions of the functions were received from the app users, let us understand that there are still a lot of aspects that we need to concern. And all of the box's users thought it was easy to use which was good enough for the elderly. However, A box's tester suggested making clearer identifiers to mark which text bobbles are the name of the song since we send the music by type in the text. Maybe we could filter that this text message is the name of the song, and change the text color to red when sending it, so then people will know this is a song's name, not a regular text message. We also wanted to allow the song to be played again by users by clicking the text bobble because users might miss messages.
 
 ### Efficiency
-Almost all of the testers agree that our project can increase the frequency of the interaction between elderly and their family members. People listen to music everyday and very often. A tester said "using music as a medium to start a conversation with another person helps encourage me to contact others more often". From their responses, we believe our app is a solution of dealing elderly's loneliness.
+Almost all of the testers agree that our project can increase the frequency of the interaction between the elderly and their family members. People listen to music every day and very often. A tester said "using music as a medium to start a conversation with another person helps encourage me to contact others more often". From their responses, we believe our app is a solution to dealing elderly's loneliness.
