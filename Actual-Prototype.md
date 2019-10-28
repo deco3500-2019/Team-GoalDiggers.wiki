@@ -1,5 +1,5 @@
 # Description
-The actual prototype was made and exhibited at the showcase. The following figure showed the process of how the elderly or their children access to the application or MusicBox. We decided to display the partial functionality which sending the message to each other instead of the whole application. Besides, the message can send music by a specific name, and the player will automatically play the music once the message received.
+The actual prototype was made and exhibited at the showcase. Unfortunately, our team didn't record the whole process of the showcase. The following figure showed the process of how the elderly or their children access to the application or MusicBox. We decided to display the partial functionality which sending the message to each other instead of the whole application. Besides, the message can send music by a specific name, and the player will automatically play the music once the message received. 
   
 ## Login
   
