@@ -34,7 +34,7 @@ While developing the third prototype, we decided to forgive Spotify API because 
 ## 6. User testing and evaluate
 [Link to information of second testing](https://github.com/deco3500-2019/Team-GoalDiggers/wiki/2nd-User-Testing)
 
-We did another user testing of the latest prototype to discover what should be improved in the future development. The improvements will be mentioned in the section below. 
+We did another user testing of the latest prototype to discover what should be improved in the future development. And we found out that most people believe that this app can solve our domain problem and people would like to use it in the future. The function improvements will be mentioned in the section below. 
 
 ## 7. Future improvement
 We received some feedback during the showcase which would be useful for future development. It was suggested allowing users to drop music file in the music library and construct the music library together. Another suggestion was having clearer identifiers, so the receiver could understand when and what song had been sent from the other side easier. And maybe able for user to check unseen message so they won’t missed out text messages or songs.
