@@ -1,4 +1,5 @@
 ## 1. Initial Research
+[Link to user interview.](https://github.com/deco3500-2019/Team-GoalDiggers/wiki/1st-Interview)
 After defined what our domain problem is, the design process started with the research that what is the causes behind the problem and how could we improve elderly’s social connection, especially the relationship between them and their family or friends. We decided to have interviews with our target audience to find out our problems and whether they are familiar with using smartphones or other electronic devices. 
 
 From the user research and interviews, we decided to create an app and an electronic box which suits for both groups of people who do and don’t use smartphones. We also believe app and box would be an ideal way to reach our goal and solve the problem.
@@ -12,6 +13,7 @@ Our concept was to build an app and an electronic box for Music Box. The app all
 On the other side, for some elderly who don’t use smartphones a lot, we wanted to build a box with a screen on it which elderly could just check the messages by looking up the box. The box can receive message and play the song which send by the app. In addition, every box will have a unique ID so that app user would be able to recognize which box they want to send to.
 
 ## 3. Test, evaluate, iterate
+[Link to 1st user testing.](https://github.com/deco3500-2019/Team-GoalDiggers/wiki/1st-User-Testing)
 We did our first user testing of the initial prototype. At this stage of testing, we wanted to find out what other features could be added in our app and whether our concept could solve our domain problem. We interviewed some elderly and young adults which rarely contact their grandparents. Most of the interviewees thought the idea of sharing music might help increase the frequency of interaction.
 
 Our prior issue in this testing is how are we going to create the music library. Some testers suggested if we could connect to Spotify and choose song from there. Also, some suggested to create a local music library and allow them to add songs from their device. However, we wanted to try using Spotify API to connect with them.
@@ -37,6 +39,7 @@ While developing the third prototype, we decided to forgive Spotify API because 
 We did another user testing of the latest prototype to discover what should be improved in the future development. And we found out that most people believe that this app can solve our domain problem and people would like to use it in the future. The function improvements will be mentioned in the section below. 
 
 ## 7. Future improvement
+[Link to details for future work.](https://github.com/deco3500-2019/Team-GoalDiggers/wiki/Future-Work)
 We received some feedback during the showcase which would be useful for future development. It was suggested allowing users to drop music file in the music library and construct the music library together. Another suggestion was having clearer identifiers, so the receiver could understand when and what song had been sent from the other side easier. And maybe able for user to check unseen message so they won’t missed out text messages or songs.
 
 Below provides the workflow that we expected in the final product:
