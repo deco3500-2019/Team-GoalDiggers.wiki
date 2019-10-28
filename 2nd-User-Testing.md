@@ -4,7 +4,7 @@ Our goal of the second testing is to figure out whether functions are necessary 
 ## Preparation
 * Form: interviews and questionnaires (for young adults only).
 * Participants: 3 young adults and 3 elderly.
-* Materials: phone, pen, and paper to record, questionnaire, laptop, music box.
+* Materials: pen, and paper to record, questionnaire, laptop, music box.
 * Location: UQ campus
 
 ## How?
