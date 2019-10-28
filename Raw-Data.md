@@ -2,6 +2,12 @@ Here are the link:
 ## Audio recording of the first interview
 https://drive.google.com/open?id=10BkGNgMqjj67l33fd6G35xkyYKLIsf6K
 
+## User testing 1 results
+[testing 1 results](https://docs.google.com/spreadsheets/d/1Qf0sIli5rtp8_-1am985C6dbLmbrogCFXhzOFIA1JCE/edit?usp=sharing)
+
+## User testing 2 results
+[young adults' responses](https://docs.google.com/spreadsheets/d/1yUe7eyScPazJcueN0qUA-lzIVM4SDCulkyaNY5FyR0Q/edit#gid=364422255)
+
 ## Reference
 > AARP research 2018, ‘Loneliness and social connections’, A National Survey of Adults 45 and Older, retrieved from https://www.aarp.org/content/dam/aarp/research/surveys_statistics/life-leisure/2018/loneliness-social-connections-2018.doi.10.26419-2Fres.00246.001.pdf
 
