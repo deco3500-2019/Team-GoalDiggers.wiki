@@ -10,7 +10,9 @@ https://marvelapp.com/ce8b3f1
 Our main target was focusing on the elderly and their children, friends. A detailed prototype is available on MavelApp. Besides, to deploy the prototype, the whole deployment process has been written clearly. The fully functional web application can be found on the first page of our team ([Here](https://github.com/deco3500-2019/Team-GoalDiggers)). 
 
 ## The Elderly
-
+The elderly are able to keep the MusicBox. It is a small box that provided a communication device which can read the messages and song on the screen. The screen included a touch screen feature. Besides, this is purposed to control the text message feature and send a message to someone.
+  
+On the other hand, each of the MusicBox labelled a unique ID. It is located beside the MusicBox. Each of the MusicBox's ID is a room name. The reason is to prevent an unknown person to login to the same room. This also helps to improve the security issue and avoid unknown person spam others.
 
 ### MusicBox
 
@@ -20,14 +22,23 @@ Our main target was focusing on the elderly and their children, friends. A detai
 
 ## Children
 
+
+### Login
+
+
 ### Connect to MusicBox by MusicBox's ID
 
 
 ### Send Message with Music
 
+
 ## Friend
+
 
 ### Send Message with Music
 
+
 ## User Flow
+The user flow contains all the screen page of the high-fidelity prototype. To understand the connection between the pages, the flow lines have drawn clearly.  
+  
 ![Imgur](https://i.imgur.com/IOrIy9n.png)
