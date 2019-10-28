@@ -13,32 +13,24 @@ Our main target was focusing on the elderly and their children, friends. A detai
 The elderly are able to keep the MusicBox. It is a small box that provided a communication device which can read the messages and song on the screen. The screen included a touch screen feature. Besides, this is purposed to control the text message feature and send a message to someone.
   
 On the other hand, each of the MusicBox labelled a unique ID. It is located beside the MusicBox. Each of the MusicBox's ID is a room name. The reason is to prevent an unknown person to login to the same room. This also helps to improve the security issue and avoid unknown person spam others.
-
-### MusicBox
-
-
-### Send Message with Music
-
-
+  
 ## Children
 
-
-### Login
-
-
+  
 ### Connect to MusicBox by MusicBox's ID
 
+  
+## Common feature
+### Login
+Due to the consideration of security, every user must register a single account to use the application or the MusicBox. This to help the users have a better experience with the product.
 
-### Send Message with Music
+###
 
-
-## Friend
-
-
-### Send Message with Music
-
+![Imgur](https://i.imgur.com/cvlL4Sw.jpg)
+  
+The database contains the login details instead of personal details. In the future, users can decide to permit the database to store personal details. This may help us to improve the application product but not using the user's personal details.
 
 ## User Flow
-The user flow contains all the screen page of the high-fidelity prototype. To understand the connection between the pages, the flow lines have drawn clearly.  
+The user flow contains all the screen page of the high-fidelity prototype. To understand the connection between the pages, the flow lines have drawn clearly. The high fidelity prototype is the fully functional product which included every feature. However, our team decided to make the partial feature to test since we had limited times. The actual prototype can be found on the [Actual Prototype](https://github.com/deco3500-2019/Team-GoalDiggers/wiki/Actual-Prototype) page.
   
-![Imgur](https://i.imgur.com/IOrIy9n.png)
+<img src="https://i.imgur.com/IOrIy9n.png"  width="390" height="780"></img>
