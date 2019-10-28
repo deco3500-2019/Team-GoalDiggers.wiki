@@ -4,25 +4,25 @@ The actual prototype was made and exhibited at the showcase. Unfortunately, our 
 # Difficulties
 
 ## Tech Difficulties: 
-* With spotify, apply and connect to the api
+* With Spotify, apply and connect to the API
 * limitation for the song (only highlight of the song)
-* Harder to trigger song function with data from api
+* Harder to trigger song function with data from API
 
 # Future features:
 * Drop music file in the same library
 * Construct the music library together, 
-* When they use it, suddenly trigger new song, they can discover new song and listen it together
+* When they use it, suddenly trigger new song, they can discover a new song and listen to it together
 
 # Testing result: 
 * Change green and black to white and orange 
 * User loves landscape 
-* User doesnt know who is the person who ks chatting => adding the login function 
-* I have multiple children => created a chat room to separate userp
+* User doesn't know who is the person who ks chatting => adding the login function 
+* I have multiple children => created a chat room to separate users
 
 # Recommend
-* Screenshot of spotify api playlist, add static webpage playlist to the flow
+* Screenshot of Spotify API playlist, add static webpage playlist to the flow
 
-## Did u find music connect people? 
+## Did u find music can connect people? 
 * Encourage people to chat with each other and also encourage them to meet in the outside world 
 
 
