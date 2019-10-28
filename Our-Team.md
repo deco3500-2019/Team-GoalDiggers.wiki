@@ -1,5 +1,5 @@
 # Introduction
-We are Team Goal Diggers. A design team to create the connection between the elderly, their children and friends with a web application. We support them the needs of mental cares through understanding their activity with their children and friends and help them connect with each other by using our application called MusicBox.
+We are Team Goal Diggers. A design team to create the connection between the elderly, their children and friends with a mobile application. We support them the needs of mental cares through understanding their activity with their children and friends and help them connect with each other by using our application called MusicBox.
 
 ## Team Members
 * Wai To Wong (Wilson) 
