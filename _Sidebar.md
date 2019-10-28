@@ -21,7 +21,6 @@
 ### Sprint 1
 * [Project Proposal](Proposal)  
 * [Evaluation Plan](Evaluation) 
-* [Preparation Documents](Preparation-Documents)
 
 ***
 
