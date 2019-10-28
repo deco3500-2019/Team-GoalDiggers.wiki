@@ -13,6 +13,6 @@ The team briefly describes what is the purpose of the app, its function, and its
 ## Questionnaires
 1. Do you think the interface is simple enough?
 2. Do you think our color scheme (orange) looks comfortable for you?
-3. Do you think we need to keep our text font bigger size?
+3. Do you think we need to keep our text font in bigger size?
 4. Do you like the way we send music (from the list)?
 5. What functions you would like us to add in our prototype?
