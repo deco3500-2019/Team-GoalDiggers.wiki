@@ -7,7 +7,7 @@ We are Team Goal Diggers. A design team to create the connection between the eld
 * Nguyen Duc Hung (44064499) 
 * Pei-Shih Chu (Mimi) (44087948)
 
-## Team Contrition
+## Team Contribution
 ### Wai To Wong (Wilson)
 ### Wu Lai Yin (Peter)
 As a developer, my contribution would be programming and researching about the understanding of problem space. I have read research papers, conducted data analysis and did the user testing. Due to the knowledge of Human-Computer Interaction that I learned last year, I can apply some of the concepts, such as the heuristic evaluation, cognitive walkthrough and system usability scale. By using those concepts, our team can easier to focus on achieving some goals.  Furthermore, I contributed some of the codings in the product by using React.js to develop our product. But the documentation of this project is still my main job.
