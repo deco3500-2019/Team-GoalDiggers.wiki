@@ -9,6 +9,7 @@ We are Team Goal Diggers. A design team to create the connection between the eld
 
 ## Team Contribution
 ### Wai To Wong (Wilson)
+I worked as a designer in the early stages and helped with the programming side in the later stages. In the early stage, I helped identified our problem domain and designed one of the concepts of the prototype. I planned the design process of our prototype, arranging the timetable for interviews and users test in different stages. In the later stage, after we decided to use the web-based application as our prototype, I helped with most of the HTML and CSS part of the application and design the task-flow of the app. Moreover, I made the physical prototype(the music box) for the team's showcase and helped with documentation in the later stage.
 ### Wu Lai Yin (Peter)
 As a developer, my contribution would be programming and researching about the understanding of problem space. I have read research papers, conducted data analysis and did the user testing. Due to the knowledge of Human-Computer Interaction that I learned last year, I can apply some of the concepts, such as the heuristic evaluation, cognitive walkthrough and system usability scale. By using those concepts, our team can easier to focus on achieving some goals.  Furthermore, I contributed some of the codings in the product by using React.js to develop our product. But the documentation of this project is still my main job.
   
