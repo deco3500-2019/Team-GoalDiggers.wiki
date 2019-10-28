@@ -33,7 +33,7 @@
 
 ### Sprint 3
 * [1st User Testing](1st-User-Testing)
-* [1st Result and Evaluation](1st-Results-and-Evaluation)
+* [1st Results and Evaluation](1st-Results-and-Evaluation)
 
 ***
 
