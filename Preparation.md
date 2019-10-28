@@ -12,4 +12,4 @@ Apart from the poster we made, we also prepared a pitch of introduction for audi
 <img width="1440" alt="Screen Shot 2019-10-28 at 10 02 05 AM" src="https://user-images.githubusercontent.com/41930494/67646633-ce101e80-f97a-11e9-879a-8cb4f1d28a73.png">
 
 ### Music Boxx
-![box](https://user-images.githubusercontent.com/41930494/67647203-5affab80-f96c-11e9-8230-46cde61496a4.jpg)
+![box](https://user-images.githubusercontent.com/41930494/67647224-7074d580-f96c-11e9-8df4-9e8d842368e1.jpg)
