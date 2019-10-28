@@ -32,14 +32,14 @@
 ***
 
 ### Sprint 3
-* [1st User Testing](2nd-User-Testing)
-* [1st Result and Evaluation](2nd-Result-and-Evaluation)
+* [1st User Testing](1st-User-Testing)
+* [1st Result and Evaluation](1st-Results-and-Evaluation)
 
 ***
 
 ### Sprint 4
 * [2nd User Testing](2nd-User-Testing)
-* [2nd Result and Evaluation](2nd-Result-and-Evaluation)
+* [2nd Results and Evaluation](2nd-Results-and-Evaluation)
 
 ***
 
